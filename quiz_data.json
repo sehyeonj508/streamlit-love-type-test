@@ -1,0 +1,52 @@
+[
+  {
+    "question": "연인이 연락이 늦을 때 나는...",
+    "options": ["별로 신경 쓰지 않는다", "혹시 문제가 있는 건 아닐까 걱정된다", "나도 굳이 먼저 연락하지 않는다"],
+    "type": ["secure", "anxious", "avoidant"]
+  },
+  {
+    "question": "상대가 나에게 애정을 표현할 때 나는...",
+    "options": ["편안하게 받아들인다", "더 확인받고 싶어진다", "부담스럽게 느껴진다"],
+    "type": ["secure", "anxious", "avoidant"]
+  },
+  {
+    "question": "갈등 상황이 생기면 나는...",
+    "options": ["대화를 통해 해결하려 한다", "계속 생각하면서 불안해한다", "피하거나 거리를 둔다"],
+    "type": ["secure", "anxious", "avoidant"]
+  },
+  {
+    "question": "연애에서 나는 어떤 편인가?",
+    "options": ["서로 믿고 편안한 관계를 원한다", "상대의 마음이 항상 궁금하다", "혼자 있는 시간도 중요하다"],
+    "type": ["secure", "anxious", "avoidant"]
+  },
+  {
+    "question": "상대가 나에게 소홀해 보일 때 나는...",
+    "options": ["상황을 이해하려 한다", "서운함이 크게 느껴진다", "감정을 숨기고 거리 둔다"],
+    "type": ["secure", "anxious", "avoidant"]
+  },
+  {
+    "question": "연애 초반 나는...",
+    "options": ["자연스럽게 관계를 이어간다", "상대의 반응에 민감해진다", "너무 가까워지는 게 부담스럽다"],
+    "type": ["secure", "anxious", "avoidant"]
+  },
+  {
+    "question": "상대가 나를 좋아한다고 표현하면 나는...",
+    "options": ["기쁘고 안정감을 느낀다", "진짜인지 계속 확인하고 싶다", "거리를 두고 싶어진다"],
+    "type": ["secure", "anxious", "avoidant"]
+  },
+  {
+    "question": "연애 중 감정 표현은...",
+    "options": ["솔직하게 한다", "많이 표현하려 한다", "잘 표현하지 않는다"],
+    "type": ["secure", "anxious", "avoidant"]
+  },
+  {
+    "question": "이별 상황에서 나는...",
+    "options": ["힘들지만 받아들이려 한다", "계속 붙잡고 싶어진다", "비교적 빨리 정리하려 한다"],
+    "type": ["secure", "anxious", "avoidant"]
+  },
+  {
+    "question": "연애에서 가장 중요한 것은...",
+    "options": ["신뢰와 안정감", "사랑받고 있다는 확신", "개인의 자유와 거리"],
+    "type": ["secure", "anxious", "avoidant"]
+  }
+]
